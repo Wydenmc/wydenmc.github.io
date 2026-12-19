@@ -6,8 +6,8 @@
     downloads Wyden Launcher, verifies SHA-256, and creates Start Menu / Desktop shortcuts.
 
 .NOTES
-    Intended to be hosted at https://wydenmc.net/install.ps1 (or https://wydenmc.github.io/install.ps1).
-    Works via: irm https://wydenmc.github.io/install.ps1 | iex
+    Intended to be hosted at https://wydenmc.net/install.ps1 (with GitHub Pages redirect from wydenmc.github.io).
+    Works via: irm https://wydenmc.net/install.ps1 | iex
 #>
 [CmdletBinding()]
 param(
@@ -27,7 +27,7 @@ try {
     # PowerShell 7+ negotiates TLS automatically
 }
 
-$script:UserAgent = 'WydenLauncher-Bootstrapper/0.1.0'
+$script:UserAgent = 'WydenLauncher-Bootstrapper/0.1.2'
 
 function Test-IsAdministrator {
     $identity = [Security.Principal.WindowsIdentity]::GetCurrent()

@@ -1,0 +1,13 @@
+{
+  "version": "0.1.2-beta",
+  "channel": "beta",
+  "publishedAt": "2026-12-19T20:20:29Z",
+  "downloadUrl": "https://github.com/DenWY1/wyden-launcher/releases/download/v0.1.2-beta/Wyden-0.1.2-beta-win-x64.zip",
+  "sha256": "c60d4553a0ae2b90a46ecb7d872bfb84db892fd9f1c2ed7a5737e3ffbf0f87b8",
+  "sizeBytes": 89995354,
+  "runtime": "self-contained",
+  "releaseNotesUrl": "https://wydenmc.net/releases",
+  "installerUrl": "https://github.com/DenWY1/wyden-launcher/releases/download/v0.1.2-beta/WydenSetup-0.1.2-beta-win-x64.exe",
+  "installerSha256": "0d22116144f7982a6f5070241a7acc539a31b6bcabf1749244eaaf5359c76fa4",
+  "installerSizeBytes": 61579494
+}
