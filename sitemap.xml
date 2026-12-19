@@ -7,6 +7,18 @@
     <loc>https://wydenmc.net/releases</loc>
   </url>
   <url>
+    <loc>https://wydenmc.net/crash</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/pack</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/migrate</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/blog</loc>
+  </url>
+  <url>
     <loc>https://wydenmc.net/docs</loc>
   </url>
   <url>
@@ -25,6 +37,18 @@
     <loc>https://wydenmc.net/en/releases</loc>
   </url>
   <url>
+    <loc>https://wydenmc.net/en/crash</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/en/pack</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/en/migrate</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/en/blog</loc>
+  </url>
+  <url>
     <loc>https://wydenmc.net/en/docs</loc>
   </url>
   <url>
@@ -35,5 +59,23 @@
   </url>
   <url>
     <loc>https://wydenmc.net/en/terms</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/blog/0-1-2-beta-sync-and-icons</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/en/blog/0-1-2-beta-sync-and-icons</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/blog/why-native-windows-launcher</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/en/blog/why-native-windows-launcher</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/blog/how-options-sync-works</loc>
+  </url>
+  <url>
+    <loc>https://wydenmc.net/en/blog/how-options-sync-works</loc>
   </url>
 </urlset>
