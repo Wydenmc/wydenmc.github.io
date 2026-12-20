@@ -2,86 +2,114 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wydenmc.net/</loc>
+    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/releases</loc>
+    <loc>https://wydenmc.net/en/</loc>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/crash</loc>
+    <loc>https://wydenmc.net/releases/</loc>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/pack</loc>
+    <loc>https://wydenmc.net/en/releases/</loc>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/migrate</loc>
+    <loc>https://wydenmc.net/docs/</loc>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/blog</loc>
+    <loc>https://wydenmc.net/en/docs/</loc>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/docs</loc>
+    <loc>https://wydenmc.net/blog/</loc>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/roadmap</loc>
+    <loc>https://wydenmc.net/en/blog/</loc>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/privacy</loc>
+    <loc>https://wydenmc.net/roadmap/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/terms</loc>
+    <loc>https://wydenmc.net/en/roadmap/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en</loc>
+    <loc>https://wydenmc.net/crash/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/releases</loc>
+    <loc>https://wydenmc.net/en/crash/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/crash</loc>
+    <loc>https://wydenmc.net/pack/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/pack</loc>
+    <loc>https://wydenmc.net/en/pack/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/migrate</loc>
+    <loc>https://wydenmc.net/migrate/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/blog</loc>
+    <loc>https://wydenmc.net/en/migrate/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/docs</loc>
+    <loc>https://wydenmc.net/privacy/</loc>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/roadmap</loc>
+    <loc>https://wydenmc.net/en/privacy/</loc>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/privacy</loc>
+    <loc>https://wydenmc.net/terms/</loc>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/terms</loc>
+    <loc>https://wydenmc.net/en/terms/</loc>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/blog/release-0-1-3-beta</loc>
+    <loc>https://wydenmc.net/blog/release-0-1-3-beta/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/blog/release-0-1-3-beta</loc>
+    <loc>https://wydenmc.net/en/blog/release-0-1-3-beta/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/blog/0-1-2-beta-sync-and-icons</loc>
+    <loc>https://wydenmc.net/blog/0-1-2-beta-sync-and-icons/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/blog/0-1-2-beta-sync-and-icons</loc>
+    <loc>https://wydenmc.net/en/blog/0-1-2-beta-sync-and-icons/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/blog/why-native-windows-launcher</loc>
+    <loc>https://wydenmc.net/blog/why-native-windows-launcher/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/blog/why-native-windows-launcher</loc>
+    <loc>https://wydenmc.net/en/blog/why-native-windows-launcher/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/blog/how-options-sync-works</loc>
+    <loc>https://wydenmc.net/blog/how-options-sync-works/</loc>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://wydenmc.net/en/blog/how-options-sync-works</loc>
+    <loc>https://wydenmc.net/en/blog/how-options-sync-works/</loc>
+    <priority>0.6</priority>
   </url>
 </urlset>
