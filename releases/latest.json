@@ -1,13 +1,13 @@
 {
-  "version": "0.1.2-beta",
+  "version": "0.1.3-beta",
   "channel": "beta",
-  "publishedAt": "2026-12-19T20:20:29Z",
-  "downloadUrl": "https://github.com/DenWY1/wyden-launcher/releases/download/v0.1.2-beta/Wyden-0.1.2-beta-win-x64.zip",
-  "sha256": "c60d4553a0ae2b90a46ecb7d872bfb84db892fd9f1c2ed7a5737e3ffbf0f87b8",
-  "sizeBytes": 89995354,
+  "publishedAt": "2026-12-20T12:27:24Z",
+  "downloadUrl": "https://github.com/DenWY1/wyden-launcher/releases/download/v0.1.3-beta/Wyden-0.1.3-beta-win-x64.zip",
+  "sha256": "c0dea44aef8f0636d1b25d3716e78fb1967ad6439309c9436652c8c62ef4ff18",
+  "sizeBytes": 90242975,
   "runtime": "self-contained",
   "releaseNotesUrl": "https://wydenmc.net/releases",
-  "installerUrl": "https://github.com/DenWY1/wyden-launcher/releases/download/v0.1.2-beta/WydenSetup-0.1.2-beta-win-x64.exe",
-  "installerSha256": "0d22116144f7982a6f5070241a7acc539a31b6bcabf1749244eaaf5359c76fa4",
-  "installerSizeBytes": 61579494
+  "installerUrl": "https://github.com/DenWY1/wyden-launcher/releases/download/v0.1.3-beta/WydenSetup-0.1.3-beta-win-x64.exe",
+  "installerSha256": "d995c89695acce39e4ecf6fe538a4010f6af9ef0a30a7a205cec1c07b38d8a5e",
+  "installerSizeBytes": 61771775
 }
