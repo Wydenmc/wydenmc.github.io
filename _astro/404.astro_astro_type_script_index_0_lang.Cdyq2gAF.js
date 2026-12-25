@@ -1,0 +1,1 @@
+import{m as a}from"./arcticFox.BphTzK5K.js";const t=document.querySelector("[data-404-fox-btn]"),o=document.querySelector("[data-404-fox-canvas]");t&&o&&a(o,t,{width:132,height:128,initialPose:"alert"});
