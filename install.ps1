@@ -27,7 +27,7 @@ try {
     # PowerShell 7+ negotiates TLS automatically
 }
 
-$script:UserAgent = 'WydenLauncher-Bootstrapper/0.1.3'
+$script:UserAgent = 'WydenLauncher-Bootstrapper/0.2.0'
 
 function Test-IsAdministrator {
     $identity = [Security.Principal.WindowsIdentity]::GetCurrent()
@@ -263,7 +263,10 @@ New-WydenShortcut -ShortcutPath (Join-Path $startMenuDir 'Wyden Launcher.lnk') -
 
 if (-not $NoDesktopShortcut) {
     $desktopDir = [Environment]::GetFolderPath('Desktop')
-    New-WydenShortcut -ShortcutPath (Join-Path $desktopDir 'Wyden Launcher.lnk') -TargetExe $exePath -WorkingDir $InstallDir
+    $desktopShortcutPath = Join-Path $desktopDir 'Wyden Launcher.lnk'
+    if (-not (Test-Path $desktopShortcutPath)) {
+        New-WydenShortcut -ShortcutPath $desktopShortcutPath -TargetExe $exePath -WorkingDir $InstallDir
+    }
 }
 
 Write-Host "[Wyden] Wyden Launcher $version installed to $InstallDir" -ForegroundColor Green
